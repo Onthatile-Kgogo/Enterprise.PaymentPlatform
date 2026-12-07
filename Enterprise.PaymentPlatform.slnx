@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/database/">
+    <File Path="database.sql" />
+  </Folder>
+  <Folder Name="/database/storedProcs/" />
+  <Folder Name="/database/Tables/" />
+  <Folder Name="/docs/" />
+  <Folder Name="/docs/architecture/">
+    <File Path="ENGINEERING.md" />
+    <File Path="Solution_Architecture.md" />
+  </Folder>
+  <Folder Name="/docs/planning/">
+    <File Path="Implementation_Plan.md" />
+  </Folder>
+  <Folder Name="/docs/requirements/">
+    <File Path="Requirements.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Enterprise.Payment.Api/Enterprise.Payment.Api.csproj" />
+    <Project Path="src/Enterprise.Payment.Application/Enterprise.Payment.Application.csproj" />
+    <Project Path="src/Enterprise.Payment.Contracts/Enterprise.Payment.Contracts.csproj" />
+    <Project Path="src/Enterprise.Payment.Infrastructure/Enterprise.Payment.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Enterprise.Payment.Tests/Enterprise.Payment.Tests.csproj" />
+  </Folder>
+</Solution>
