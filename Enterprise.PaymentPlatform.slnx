@@ -1,19 +1,19 @@
 <Solution>
   <Folder Name="/database/">
-    <File Path="database.sql" />
+    <File Path="database/database.sql" />
   </Folder>
   <Folder Name="/database/storedProcs/" />
   <Folder Name="/database/Tables/" />
   <Folder Name="/docs/" />
   <Folder Name="/docs/architecture/">
-    <File Path="ENGINEERING.md" />
-    <File Path="Solution_Architecture.md" />
+    <File Path="docs/architecture/ENGINEERING.md" />
+    <File Path="docs/architecture/Solution_Architecture.md" />
   </Folder>
   <Folder Name="/docs/planning/">
-    <File Path="Implementation_Plan.md" />
+    <File Path="docs/planning/Implementation_Plan.md" />
   </Folder>
   <Folder Name="/docs/requirements/">
-    <File Path="Requirements.md" />
+    <File Path="docs/requirements/Requirements.md" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="src/Enterprise.Payment.Api/Enterprise.Payment.Api.csproj" />
