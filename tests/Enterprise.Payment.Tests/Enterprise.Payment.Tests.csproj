@@ -19,6 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\src\Enterprise.Payment.Api\Enterprise.Payment.Api.csproj" />
     <ProjectReference Include="..\..\src\Enterprise.Payment.Application\Enterprise.Payment.Application.csproj" />
     <ProjectReference Include="..\..\src\Enterprise.Payment.Infrastructure\Enterprise.Payment.Infrastructure.csproj" />
     <ProjectReference Include="..\..\src\Enterprise.Payment.Contracts\Enterprise.Payment.Contracts.csproj" />
